@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Franka Emika Panda 7-DOF IK Benchmarking & MuJoCo Visualization
 
 A complete inverse kinematics benchmarking and interactive visualization platform for the 7-DOF Franka Emika Panda robotic arm, combining:
@@ -115,3 +116,6 @@ cd frontend
 npm run dev
 ```
 Open `http://localhost:5173` in your browser.
+=======
+# Kinematics
+>>>>>>> 74b89e8f9554a28b9ff58364f30a52e00a93e804
